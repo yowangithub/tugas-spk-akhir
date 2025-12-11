@@ -1,0 +1,16 @@
+Company,TypeName,Inches,CPU,RAM,GPU,Memory,Price_euros,Kebutuhan
+Asus,Gaming,15.6,i7,16,RTX 3060,512 SSD,1500,Gaming
+Acer,Notebook,14,i5,8,Integrated,256 SSD,600,Office
+Lenovo,Ultrabook,13.3,i5,8,Integrated,256 SSD,700,Office
+Dell,Workstation,15.6,i7,32,RTX 3070,1 TB SSD,2500,Editing
+HP,Notebook,15.6,i3,4,Integrated,500 HDD,400,Pelajar
+MSI,Gaming,17.3,i9,32,RTX 3080,1 TB SSD,3500,Gaming
+Apple,Ultrabook,13.3,i5,8,Integrated,256 SSD,1200,Office
+Asus,Notebook,15.6,i5,8,GTX 1650,512 SSD,900,Editing
+Acer,Notebook,15.6,i3,4,Integrated,256 SSD,350,Pelajar
+Lenovo,Gaming,16,i7,16,RTX 3050,512 SSD,1400,Gaming
+Dell,Notebook,14,i5,8,Integrated,256 SSD,650,Office
+HP,Workstation,15.6,i7,16,RTX 3060,1 TB SSD,1800,Editing
+MSI,Gaming,17.3,i7,16,RTX 3070,1 TB SSD,2200,Gaming
+Acer,Notebook,15.6,i5,8,Integrated,512 SSD,750,Office
+Asus,Notebook,14,i3,4,Integrated,256 SSD,300,Pelajar
